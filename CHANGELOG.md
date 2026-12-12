@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.118.0](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.117.1...v0.118.0) (2026-12-12)
+
+
+### Features
+
+* tell AIR when a refused quota resets in its session failure record ([#1828](https://github.com/agentclientprotocol/claude-agent-acp/issues/1828)) ([c0afbf7](https://github.com/agentclientprotocol/claude-agent-acp/commit/c0afbf7fe8d93a6b4524edda5cfa130e009d5a1f))
+
+
+### Bug Fixes
+
+* title each forked session from its own prompts ([#1826](https://github.com/agentclientprotocol/claude-agent-acp/issues/1826)) ([2a7e145](https://github.com/agentclientprotocol/claude-agent-acp/commit/2a7e145bf8440fb7bca378b5f40c2a595101758d))
+
 ## [0.117.1](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.117.0...v0.117.1) (2026-12-11)
 
 
